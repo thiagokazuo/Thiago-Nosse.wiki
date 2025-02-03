@@ -129,7 +129,4 @@ E-mail: [thiagotabata2012@gmail.com]
 LinkedIn: [https://www.linkedin.com/in/thiago-nosse/]
 
 
-Este projeto foi desenvolvido com o objetivo de fornecer uma solução segura e eficiente para gerenciamento de procedimentos. Agradecemos o seu interesse e compreensão em relação à política de código fechado.
-
-
-Pronto! Seu repositório agora terá uma documentação completa e profissional. 😊
+Este projeto foi desenvolvido com o objetivo de fornecer uma solução segura e eficiente para gerenciamento de procedimentos. Agradecemos o seu interesse e compreensão em relação à política de código fechado. 😊
