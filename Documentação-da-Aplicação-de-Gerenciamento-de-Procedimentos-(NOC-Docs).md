@@ -131,12 +131,5 @@ LinkedIn: [https://www.linkedin.com/in/thiago-nosse/]
 
 Este projeto foi desenvolvido com o objetivo de fornecer uma solução segura e eficiente para gerenciamento de procedimentos. Agradecemos o seu interesse e compreensão em relação à política de código fechado.
 
-Copy
-
-### Como usar:
-1. Copie o conteúdo acima.
-2. Crie um arquivo chamado `README.md` na raiz do seu repositório.
-3. Cole o conteúdo no arquivo.
-4. Substitua os placeholders (como `[thiagotabata2012@gmail.com]`, `[https://www.linkedin.com/in/thiago-nosse/]`, etc.) pelas suas informações reais.
 
 Pronto! Seu repositório agora terá uma documentação completa e profissional. 😊
